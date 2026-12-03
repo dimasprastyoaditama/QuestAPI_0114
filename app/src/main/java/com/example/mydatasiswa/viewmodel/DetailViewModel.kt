@@ -40,6 +40,9 @@ class DetailViewModel(savedStateHandle: SavedStateHandle,private val repositoryD
                 StatusUIDetail.Error
             } catch (e: HttpException) {
                 StatusUIDetail.Error
+            } catch (e: Exception) {
+            e.printStackTrace()
+            StatusUIDetail.Error
             }
         }
     }
