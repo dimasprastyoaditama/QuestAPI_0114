@@ -27,5 +27,8 @@ class DetailViewModel(savedStateHandle: SavedStateHandle,private val repositoryD
     var statusUIDetail: StatusUIDetail by mutableStateOf(StatusUIDetail.Loading)
         private set
 
+    init {
+        getSatuSiswa()
+    }
 
 }
