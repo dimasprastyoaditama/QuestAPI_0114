@@ -11,6 +11,9 @@ import retrofit2.http.Query
 
 interface ServiceApiSiswa {
     @GET("bacateman.php")
+    suspend fun getSiswa(): List<DataSiswa>
+
+    @GET("bacateman.php")
     suspend fun getSatuSiswa(@Query("id") id: Int): DataSiswa
 
     @POST("insertTM.php")
