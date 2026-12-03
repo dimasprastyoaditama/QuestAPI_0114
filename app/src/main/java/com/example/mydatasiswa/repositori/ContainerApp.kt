@@ -13,7 +13,7 @@ interface ContainerApp {
 
 class DefaultContainerApp : ContainerApp {
 
-    private val baseurl = "http://192.168.0.199/umyTI/"
+    private val baseurl = "http://192.168.102.177/umyTI/"
 
     private val retrofit: Retrofit = Retrofit.Builder()
         .baseUrl(baseurl)
